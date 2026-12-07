@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="An editable CAS Creativity journal for business and investing reflections."
+    />
+    <meta name="theme-color" content="#0b1f3a" />
+    <title>Business &amp; Investing Reflection Journal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <a class="brand" href="#overview" aria-label="Journal home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" role="img">
+            <path d="M6 24V15h5v9H6Zm8 0V9h5v15h-5Zm8 0V4h5v20h-5Z" />
+          </svg>
+        </span>
+        <span>
+          <strong>Capital Notes</strong>
+          <small>CAS Creativity Journal</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a class="active" href="#overview">Overview</a>
+        <a href="#journal">Journal</a>
+        <a href="#prompts">Prompts</a>
+        <a href="#evidence">Evidence</a>
+      </nav>
+
+      <button class="primary-button compact" type="button" data-action="new-entry">
+        <svg viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M10 4v12M4 10h12" />
+        </svg>
+        New entry
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="overview">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span>Business &amp; Investing</span>
+            <span class="eyebrow-divider" aria-hidden="true"></span>
+            <span>Creativity</span>
+          </div>
+          <h1>Learn the idea.<br /><span>Make it your own.</span></h1>
+          <p class="hero-lede">
+            A private workspace for turning business and investing research into
+            short, honest reflections in your own words.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-button" type="button" data-action="new-entry">
+              Write a reflection
+            </button>
+            <a class="text-link" href="#prompts">Browse reflection prompts</a>
+          </div>
+        </div>
+
+        <aside class="project-card" aria-labelledby="project-card-title">
+          <div class="project-card-header">
+            <div>
+              <p class="micro-label">ManageBac planning context</p>
+              <h2 id="project-card-title">Project goal</h2>
+            </div>
+            <span class="honesty-badge">Template</span>
+          </div>
+          <blockquote>
+            “Read about different business and investing topics and keep a
+            reflection journal about what I learn. My goal is to better
+            understand investing and business while practicing how to explain
+            new ideas in my own words.”
+          </blockquote>
+          <p class="context-note">
+            This is the planned project description recovered from earlier CAS
+            work. It does not claim that any entry or activity is complete.
+          </p>
+          <div class="planned-outcomes">
+            <p>Planned outcome areas</p>
+            <div class="chip-row">
+              <span>Strength &amp; Growth</span>
+              <span>Challenge &amp; Skills</span>
+              <span>Commitment</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="snapshot section-shell" aria-labelledby="snapshot-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="micro-label">Journal snapshot</p>
+            <h2 id="snapshot-title">Your progress, honestly tracked</h2>
+          </div>
+          <p class="local-note">
+            <span aria-hidden="true"></span>
+            Saved only in this browser
+          </p>
+        </div>
+
+        <div class="stat-grid">
+          <article class="stat-card">
+            <div class="stat-icon blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M6 3h9l3 3v15H6V3Z" />
+                <path d="M14 3v4h4M9 11h6M9 15h6" />
+              </svg>
+            </div>
+            <div>
+              <strong id="entry-count">0</strong>
+              <span>Saved entries</span>
+            </div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon slate" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="8" />
+                <path d="M12 8v4l3 2" />
+              </svg>
+            </div>
+            <div>
+              <strong id="topic-count">0</strong>
+              <span>Topics explored</span>
+            </div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M5 12.5 9.5 17 19 7.5" />
+              </svg>
+            </div>
+            <div>
+              <strong id="evidence-count">0</strong>
+              <span>Evidence notes</span>
+            </div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 3 5 6v5c0 4.5 2.8 8 7 10 4.2-2 7-5.5 7-10V6l-7-3Z" />
+                <path d="M9 12.5 11 14l4-4" />
+              </svg>
+            </div>
+            <div>
+              <strong id="outcome-count">0</strong>
+              <span>Outcomes reflected on</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="journal-section section-shell" id="journal" aria-labelledby="journal-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="micro-label">Reflection journal</p>
+            <h2 id="journal-title">Entries</h2>
+            <p class="section-intro">
+              Nothing is prefilled as completed. Add only what you actually read,
+              learned, and reflected on.
+            </p>
+          </div>
+          <div class="toolbar">
+            <label class="search-box">
+              <span class="sr-only">Search entries</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="8.5" cy="8.5" r="5.5" />
+                <path d="m13 13 4 4" />
+              </svg>
+              <input id="search-input" type="search" placeholder="Search entries" />
+            </label>
+            <select id="topic-filter" aria-label="Filter by topic">
+              <option value="all">All topics</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="entry-list" class="entry-list" aria-live="polite"></div>
+
+        <div id="empty-state" class="empty-state">
+          <div class="empty-illustration" aria-hidden="true">
+            <div class="paper">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="pencil"></div>
+          </div>
+          <h3>Your first reflection starts here</h3>
+          <p>
+            Choose a real topic you explored, then write what changed in your
+            understanding. Dates and evidence are optional until you have them.
+          </p>
+          <button class="secondary-button" type="button" data-action="new-entry">
+            Create first entry
+          </button>
+        </div>
+
+        <div id="no-results" class="empty-state compact-empty" hidden>
+          <h3>No matching entries</h3>
+          <p>Try another search term or topic filter.</p>
+        </div>
+      </section>
+
+      <section class="prompt-section" id="prompts" aria-labelledby="prompts-title">
+        <div class="section-shell">
+          <div class="section-heading prompt-heading">
+            <p class="micro-label light">When the page feels blank</p>
+            <h2 id="prompts-title">Start with a better question</h2>
+            <p>
+              Use these as writing prompts—not as completed reflection text.
+              Your answer should describe your own learning.
+            </p>
+          </div>
+
+          <div class="prompt-grid">
+            <article class="prompt-card">
+              <span class="prompt-kicker">Understand</span>
+              <h3>What idea can I now explain without copying the source?</h3>
+              <p>Define it simply, then give an example that makes sense to you.</p>
+              <button type="button" data-prompt="What idea can I now explain without copying the source?">Use this prompt</button>
+            </article>
+            <article class="prompt-card">
+              <span class="prompt-kicker">Question</span>
+              <h3>What assumption did this topic challenge?</h3>
+              <p>Compare what you believed before with what you think now.</p>
+              <button type="button" data-prompt="What assumption did this topic challenge?">Use this prompt</button>
+            </article>
+            <article class="prompt-card">
+              <span class="prompt-kicker">Connect</span>
+              <h3>Where could this idea appear in a real business?</h3>
+              <p>Connect the concept to a company, decision, or situation you know.</p>
+              <button type="button" data-prompt="Where could this idea appear in a real business?">Use this prompt</button>
+            </article>
+            <article class="prompt-card">
+              <span class="prompt-kicker">Evaluate</span>
+              <h3>What risk or limitation matters most?</h3>
+              <p>Look beyond the upside and identify what could change the outcome.</p>
+              <button type="button" data-prompt="What risk or limitation matters most?">Use this prompt</button>
+            </article>
+          </div>
+
+          <div class="topic-bank">
+            <div>
+              <p class="micro-label light">Topic starters</p>
+              <h3>Ideas to research next</h3>
+            </div>
+            <div class="topic-pills" aria-label="Suggested research topics">
+              <button type="button" data-topic="Index funds">Index funds</button>
+              <button type="button" data-topic="Compound interest">Compound interest</button>
+              <button type="button" data-topic="Diversification">Diversification</button>
+              <button type="button" data-topic="Business models">Business models</button>
+              <button type="button" data-topic="Risk and return">Risk &amp; return</button>
+              <button type="button" data-topic="Market psychology">Market psychology</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="evidence-section section-shell" id="evidence" aria-labelledby="evidence-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="micro-label">Evidence &amp; backup</p>
+            <h2 id="evidence-title">Keep the record yours</h2>
+            <p class="section-intro">
+              Evidence notes describe real files or links you already have. The
+              website never invents or uploads proof for you.
+            </p>
+          </div>
+        </div>
+
+        <div class="evidence-layout">
+          <article class="evidence-panel">
+            <div class="panel-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M7 3h7l4 4v14H7V3Z" />
+                <path d="M14 3v5h5M10 13h5M10 17h5" />
+              </svg>
+            </div>
+            <div>
+              <h3>Evidence lives with each entry</h3>
+              <p>
+                Add a real source link, document title, screenshot filename, or
+                short note when you edit an entry.
+              </p>
+              <button class="text-button" type="button" data-action="new-entry">Add an entry with evidence</button>
+            </div>
+          </article>
+
+          <article class="backup-panel">
+            <div>
+              <p class="micro-label">Portable copy</p>
+              <h3>Back up your journal</h3>
+              <p>Export everything as a JSON file, or restore a previous export.</p>
+            </div>
+            <div class="backup-actions">
+              <button class="secondary-button" type="button" id="export-button">Export backup</button>
+              <button class="quiet-button" type="button" id="import-button">Import backup</button>
+              <input id="import-file" type="file" accept="application/json" hidden />
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="section-shell footer-inner">
+        <div>
+          <strong>Capital Notes</strong>
+          <p>Built for honest CAS reflection—not fabricated completion.</p>
+        </div>
+        <div class="footer-status">
+          <span aria-hidden="true"></span>
+          <p>Entries stay on this device unless you export them.</p>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="entry-dialog" aria-labelledby="dialog-title">
+      <form id="entry-form" method="dialog">
+        <div class="dialog-header">
+          <div>
+            <p class="micro-label">Reflection editor</p>
+            <h2 id="dialog-title">New journal entry</h2>
+          </div>
+          <button class="icon-button" type="button" id="close-dialog" aria-label="Close editor">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="m5 5 10 10M15 5 5 15" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="dialog-body">
+          <input id="entry-id" type="hidden" />
+          <div class="form-grid two-col">
+            <label>
+              <span>Topic <em>required</em></span>
+              <input id="entry-topic" name="topic" type="text" required placeholder="e.g. Index funds" />
+            </label>
+            <label>
+              <span>Date explored <small>optional</small></span>
+              <input id="entry-date" name="date" type="date" />
+            </label>
+          </div>
+
+          <label>
+            <span>Source or material <small>optional</small></span>
+            <input
+              id="entry-source"
+              name="source"
+              type="text"
+              placeholder="Article, chapter, video, podcast, class discussion…"
+            />
+          </label>
+
+          <label class="draft-toggle">
+            <input id="entry-draft" name="draft" type="checkbox" />
+            <span>
+              <strong>Keep marked as a draft</strong>
+              <small>Uncheck this only after the reflection accurately describes your own learning.</small>
+            </span>
+          </label>
+
+          <label>
+            <span>What I learned <em>required</em></span>
+            <textarea
+              id="entry-learning"
+              name="learning"
+              rows="4"
+              required
+              placeholder="Explain the main idea in your own words."
+            ></textarea>
+          </label>
+
+          <label>
+            <span>My reflection <em>required</em></span>
+            <textarea
+              id="entry-reflection"
+              name="reflection"
+              rows="6"
+              required
+              placeholder="What surprised you, challenged you, or changed your understanding?"
+            ></textarea>
+            <small id="active-prompt" class="active-prompt" hidden></small>
+          </label>
+
+          <label>
+            <span>Next question or action <small>optional</small></span>
+            <textarea
+              id="entry-next"
+              name="next"
+              rows="3"
+              placeholder="What do you want to investigate or try next?"
+            ></textarea>
+          </label>
+
+          <fieldset>
+            <legend>
+              CAS outcomes reflected on <small>select only if the entry supports it</small>
+            </legend>
+            <div class="check-grid">
+              <label class="check-card">
+                <input type="checkbox" name="outcomes" value="Strength & Growth" />
+                <span><strong>Strength &amp; Growth</strong><small>Recognized growth or an area to improve</small></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" name="outcomes" value="Challenge & Skills" />
+                <span><strong>Challenge &amp; Skills</strong><small>Took on a challenge or developed a skill</small></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" name="outcomes" value="Initiative & Planning" />
+                <span><strong>Initiative &amp; Planning</strong><small>Planned topics or guided your own learning</small></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" name="outcomes" value="Commitment & Perseverance" />
+                <span><strong>Commitment &amp; Perseverance</strong><small>Showed sustained effort over time</small></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="evidence-fields">
+            <div class="evidence-fields-title">
+              <span class="panel-icon small" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M8 12.5 12.5 8a3 3 0 0 1 4.2 4.2l-6 6a4.5 4.5 0 0 1-6.4-6.4l6.2-6.2" />
+                </svg>
+              </span>
+              <div>
+                <strong>Evidence note</strong>
+                <small>Optional—only record proof that actually exists.</small>
+              </div>
+            </div>
+            <div class="form-grid two-col">
+              <label>
+                <span>File, link, or document name</span>
+                <input id="entry-evidence-title" name="evidenceTitle" type="text" placeholder="e.g. notes-index-funds.pdf" />
+              </label>
+              <label>
+                <span>Evidence URL <small>optional</small></span>
+                <input id="entry-evidence-url" name="evidenceUrl" type="url" placeholder="https://…" />
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="dialog-footer">
+          <p>Required fields are marked. Dates and evidence remain optional.</p>
+          <div>
+            <button class="quiet-button" type="button" id="cancel-dialog">Cancel</button>
+            <button class="primary-button" type="submit">Save entry</button>
+          </div>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
